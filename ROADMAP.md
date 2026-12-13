@@ -12,7 +12,7 @@ Check off topics as they are understood, implemented, and explored. The experime
 - [x] Configure VS Code
 - [x] Run `hello.py`
 - [x] Run `hello_plot.py`
-- [ ] Add `README.md` and `ROADMAP.md`
+- [x] Add `README.md` and `ROADMAP.md`
 
 ## Phase 1 — Arithmetic and Pre-Algebra
 
